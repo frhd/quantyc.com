@@ -18,12 +18,12 @@ type Project = {
 
 const live: Project[] = [
   {
-    name: 'Sitzplan.app',
-    url: 'https://www.sitzplan.app',
+    name: 'Sitzplan',
+    url: 'https://sitzplan.quantyc.com',
     descriptor: 'seating plans',
     stack: ['vue', 'typescript', 'tailwind', 'vite'],
     description:
-      'A web application for creating and managing seating plans for classrooms, events and venues. Drag-and-drop interface, export options and collaborative editing.',
+      'A free web app for teachers to create fair classroom seating plans. Drag-and-drop canvas, rules for who sits together or apart, a history that avoids repeat neighbours, and JSON export. Runs entirely in the browser; no data leaves the device.',
   },
   {
     name: 'anewra.shop',
