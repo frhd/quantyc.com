@@ -18,6 +18,14 @@ type Project = {
 
 const live: Project[] = [
   {
+    name: 'Spin-gravity station',
+    url: 'https://space.quantyc.com',
+    descriptor: 'space station',
+    stack: ['three.js', 'blender', 'python', 'vite'],
+    description:
+      'A first-generation Earth-orbit station for about twelve people that makes gravity by spinning, shown turning at its true rate above Earth. Change the spin and read what it does to gravity and comfort; click a part to learn why it exists and how it was sized. Every part is sized by a stated calculation or a cited source, and the 3D model is built from those same numbers.',
+  },
+  {
     name: 'Sitzplan',
     url: 'https://sitzplan.quantyc.com',
     descriptor: 'seating plans',
