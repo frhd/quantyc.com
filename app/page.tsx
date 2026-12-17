@@ -8,17 +8,20 @@ export default function Page() {
     <section className="max-w-[400px] transition-all duration-300 ease-in-out">
       <Mark />
       <p className="mb-4">
-        <strong>Between the idea and the thing that works, there is a lot of work.</strong>
+        <strong>Added:</strong> things that work.
       </p>
       <p className="mb-4">
-        That part is ours.
+        <strong>Changed:</strong> things that worked, but could be explained better.
       </p>
       <p className="mb-4">
-        <strong>quantyc</strong> turns plans into running software: the careful, unglamorous middle that decides whether an idea survives.
+        <strong>Removed:</strong> things that only looked like they worked.
       </p>
       <p className="mb-4">
-        <strong><Link href="/projects" className={link}>Our projects</Link></strong> run 3 to 18 months. They start with{' '}
-        <strong><a href="https://cal.com/quantyc" className={link} target="_blank" rel="noopener noreferrer">a call</a></strong>.
+        <strong>Fixed:</strong> more than would be comfortable to list.
+      </p>
+      <p className="mb-4">
+        This has been going on for some years and is expected to continue. The current state is under{' '}
+        <strong><Link href="/projects" className={link}>projects</Link></strong>.
       </p>
     </section>
   )

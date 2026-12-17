@@ -16,10 +16,10 @@ export const metadata: Metadata = {
     default: 'quantyc',
     template: '%s | quantyc',
   },
-  description: 'quantyc is a development studio.',
+  description: 'Things that work.',
   openGraph: {
     title: 'quantyc',
-    description: 'quantyc is a development studio.',
+    description: 'Things that work.',
     url: baseUrl,
     siteName: 'quantyc.com',
     locale: 'en_US',

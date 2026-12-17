@@ -166,14 +166,6 @@ export default function ProjectsPage() {
       <Mark />
       <Group label="live" projects={live} />
       <Group label="under nda" projects={underNda} />
-      <p className="mb-4">
-        <strong>
-          <a href="https://cal.com/quantyc" className={`${red} hover:underline`} target="_blank" rel="noopener noreferrer">
-            Book a call
-          </a>
-        </strong>{' '}
-        to get started with us.
-      </p>
     </section>
   )
 }
